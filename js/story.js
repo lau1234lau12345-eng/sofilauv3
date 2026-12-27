@@ -44,9 +44,9 @@ const MESES = [
     { desierto: true, lugar: 'Calle vacía', pasos: [] },
   ]},
 
-  { nombre: 'Marzo', titulo: 'Vuelta a la cursada y el 19', pelo: 'rulos', icono: '🌧️', escenas: [
-    { fondo: '03-patadita', lugar: '19 de marzo — parada del colectivo', lluvia: true, pasos: [
-      narra('Arrancó la cursada y ni se cruzaban… hasta que llegó el 19, bajo la lluvia.'),
+  { nombre: 'Marzo', titulo: 'Vuelta a la cursada y el 20', pelo: 'rulos', icono: '🌧️', escenas: [
+    { fondo: '03-patadita', lugar: '20 de marzo — parada del colectivo', lluvia: true, pasos: [
+      narra('Arrancó la cursada y ni se cruzaban… hasta que llegó el 20, bajo la lluvia.'),
       accion('Darle una patadita en joda 🦵'),
       sofi('risa', '¡Eh, dormido! ¿Seguís vivo o ya te descongelaste?'),
       lau('risa', 'Jajaja, pará un poco, que me vas a tirar. Buen día, che.'),

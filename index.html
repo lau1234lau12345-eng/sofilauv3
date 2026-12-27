@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Lau ♥ Sofi — El Viaje de 2026</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💗</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+  <!-- PORTADA -->
+  <section id="portada" class="pantalla activa">
+    <div class="lienzo">
+      <img src="assets/portada.webp" alt="Lau y Sofi, El Viaje de 2026">
+      <button class="zona" data-menu="iniciar"  style="left:62.66%;top:47.83%;width:18.55%;height:7.73%" aria-label="Iniciar viaje"></button>
+      <button class="zona" data-menu="destinos" style="left:62.66%;top:57.0%;width:18.17%;height:7.18%" aria-label="Destinos"></button>
+      <button class="zona" data-menu="recuerdos" style="left:62.66%;top:65.29%;width:18.17%;height:6.9%" aria-label="Recuerdos"></button>
+      <button class="zona" data-menu="opciones" style="left:62.66%;top:73.43%;width:18.17%;height:7.18%" aria-label="Opciones"></button>
+      <button class="zona" data-menu="salir"    style="left:62.81%;top:81.71%;width:17.93%;height:7.18%" aria-label="Salir"></button>
+      <button class="secreto" data-secreto="¡Miau! 🐱" style="left:83%;top:62%;width:14%;height:19%" aria-label="Gatito"></button>
+      <button class="secreto" data-secreto="¡Pip pip! 🚐" style="left:1%;top:24%;width:15%;height:24%" aria-label="Camioneta"></button>
+      <button class="secreto" data-secreto="Te amo ❤️" style="left:17%;top:40%;width:34%;height:36%" aria-label="Nosotros"></button>
+    </div>
+    <nav class="menu-celu">
+      <button data-menu="iniciar" class="madera principal">▶ Iniciar Viaje</button>
+      <button data-menu="destinos" class="madera">🗺️ Destinos</button>
+      <button data-menu="recuerdos" class="madera">🎒 Recuerdos</button>
+      <button data-menu="opciones" class="madera">⚙️ Opciones</button>
+      <button data-menu="salir" class="madera">❤️ Salir</button>
+    </nav>
+  </section>
+
+  <!-- VESTIDOR -->
+  <section id="vestidor" class="pantalla">
+    <header>
+      <button class="madera chico" data-ir="portada">◀ Portada</button>
+      <h2>¿Cómo salimos?</h2>
+    </header>
+    <div class="fichas">
+      <article class="ficha">
+        <h3 class="de-sofi">Sofi</h3>
+        <canvas id="ver-sofi" width="32" height="48" aria-label="Vista de Sofi"></canvas>
+        <div class="grupo" data-clave="pelo"><button data-valor="rulos">Rulos</button><button data-valor="lisa">Lisa</button></div>
+        <div class="grupo" data-clave="ropaSofi"><button data-valor="roja">Remera roja</button><button data-valor="gris">Saco gris</button></div>
+        <div class="grupo" data-clave="bolso"><button data-valor="1">Con bolso verde</button><button data-valor="0">Sin bolso</button></div>
+      </article>
+      <article class="ficha">
+        <h3 class="de-lau">Lau</h3>
+        <canvas id="ver-lau" width="32" height="48" aria-label="Vista de Lau"></canvas>
+        <div class="grupo" data-clave="ropaLau"><button data-valor="buzo">Buzo negro</button><button data-valor="river">Camiseta de River</button></div>
+        <div class="grupo" data-clave="mochila"><button data-valor="1">Con mochila roja</button><button data-valor="0">Sin mochila</button></div>
+      </article>
+    </div>
+    <button id="btn-aventura" class="madera principal">¡A la aventura! ▶</button>
+  </section>
+
+  <!-- MUNDO JUGABLE -->
+  <section id="mundo" class="pantalla">
+    <canvas id="mundo-lienzo" aria-label="Mundo del viaje. Se camina con las flechas o tocando el piso."></canvas>
+    <header>
+      <button class="madera chico" id="m-portada">◀ Portada</button>
+      <div>
+        <button class="madera chico" id="m-trofeos" aria-label="Trofeos">🏆</button>
+        <button class="madera chico" id="m-ropa" aria-label="Vestidor">👕</button>
+        <button class="madera chico" id="m-destinos" aria-label="Destinos">🗺️</button>
+      </div>
+    </header>
+    <p id="mision"></p>
+    <button id="btn-entrar" class="madera principal" hidden></button>
+  </section>
+
+  <!-- MAPA DE MESES -->
+  <section id="mapa" class="pantalla">
+    <header>
+      <button class="madera chico" data-ir="portada">◀ Portada</button>
+      <h2>El viaje de 2026</h2>
+      <button class="madera chico" id="btn-ropa">👕 Vestidor</button>
+    </header>
+    <div id="ruta"></div>
+    <footer>
+      <p id="info-mes"></p>
+      <button id="btn-viajar" class="madera principal">¡Vamos! ▶</button>
+    </footer>
+  </section>
+
+  <!-- JUEGO -->
+  <section id="juego" class="pantalla">
+    <div id="escena">
+      <div id="fondo-caja">
+        <img id="fondo" alt="">
+        <canvas id="desierto" width="320" height="180" hidden></canvas>
+        <div id="lluvia" hidden></div>
+      </div>
+      <div id="sombra"></div>
+      <img id="sp-lau" class="sprite izq" alt="Lau">
+      <img id="sp-sofi" class="sprite der" alt="Sofi">
+      <div id="lugar"></div>
+      <div id="cartel" hidden></div>
+      <div id="caja" hidden>
+        <span id="nombre"></span>
+        <p id="texto" aria-live="polite"></p>
+        <span id="sigue">▼</span>
+      </div>
+      <button id="btn-accion" class="madera principal" hidden></button>
+      <button id="btn-seguir" class="madera principal" hidden>Continuar ▶</button>
+    </div>
+    <button id="btn-mapa" class="madera chico">◀ Salir</button>
+  </section>
+
+  <!-- VENTANA (recuerdos, opciones, avisos) -->
+  <div id="ventana" hidden>
+    <div class="panel">
+      <h2 id="v-titulo"></h2>
+      <div id="v-cuerpo"></div>
+      <button id="v-cerrar" class="madera">Cerrar</button>
+    </div>
+  </div>
+
+  <div id="aviso"></div>
+  <div id="corazones"></div>
+
+  <script src="js/story.js"></script>
+  <script src="js/game.js"></script>
+  <script src="js/mundo.js"></script>
+  <script src="js/trofeos.js"></script>
+</body>
+</html>
